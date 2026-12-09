@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blake Corbit — Résumé</title>
+<meta name="description" content="Résumé of Blake Corbit, Customer Support leader.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0b0b0c; --paper:#f6f3ec; --text:#1a1a1a; --soft:#55524c; --mute:#8a867e; --rule:#dcd6ca; --signal:#e2470f;
+    --serif:'Instrument Serif',Georgia,serif; --sans:'Inter Tight',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; }
+  body { background:var(--ink); color:var(--text); font:400 10.4pt/1.5 var(--sans); -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; }
+  .bar { position:sticky; top:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:16px clamp(16px,4vw,40px); color:#ede9e0; background:rgba(11,11,12,.8); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid rgba(237,233,224,.08); font:500 13px var(--sans); }
+  .bar a.back { color:#b9b5ac; transition:color .2s; } .bar a.back:hover { color:#ede9e0; }
+  .bar .acts { display:flex; gap:10px; }
+  .bar .btn { padding:10px 16px; border-radius:999px; border:1px solid rgba(237,233,224,.18); color:#ede9e0; cursor:pointer; background:none; font:inherit; transition:all .25s; }
+  .bar .btn:hover { border-color:#ede9e0; }
+  .bar .btn.solid { background:#ede9e0; color:var(--ink); border-color:#ede9e0; }
+  .bar .btn.solid:hover { background:#ff5a1f; border-color:#ff5a1f; }
+
+  .sheet { width:min(8.5in, 100% - 24px); margin:40px auto 80px; background:var(--paper); padding:.62in .68in .6in; box-shadow:0 40px 120px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.04); border-radius:4px; }
+  header { display:grid; grid-template-columns:1fr auto; gap:20px; align-items:end; padding-bottom:16px; border-bottom:2px solid var(--text); }
+  h1 { font:400 40pt/0.95 var(--serif); letter-spacing:-.02em; }
+  h1 em { color:var(--signal); font-style:normal; }
+  .role-line { margin-top:8px; font:500 10.5pt var(--sans); letter-spacing:-.005em; }
+  .contact { text-align:right; font:400 8.4pt/1.65 var(--mono); color:var(--soft); }
+  .contact a:hover { color:var(--signal); }
+
+  .summary { margin:16px 0 14px; font-size:10.6pt; line-height:1.55; color:#26241f; }
+  .summary b { font-weight:600; color:var(--text); }
+
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin-bottom:6px; }
+  .stat { padding:10px 10px 9px 0; }
+  .stat + .stat { padding-left:12px; border-left:1px solid var(--rule); }
+  .stat b { display:block; font:400 23pt/1 var(--serif); letter-spacing:-.02em; }
+  .stat b small { font-size:.55em; color:var(--soft); }
+  .stat span { display:block; margin-top:4px; font:400 7.6pt/1.35 var(--mono); color:var(--soft); text-transform:uppercase; letter-spacing:.03em; }
+
+  h2 { font:500 8pt var(--mono); text-transform:uppercase; letter-spacing:.14em; color:var(--signal); margin:18px 0 8px; display:flex; align-items:center; gap:10px; }
+  h2::after { content:''; flex:1; height:1px; background:var(--rule); }
+
+  .job { margin-bottom:12px; }
+  .job-head, h2 { break-after:avoid-page; }
+  li, .two, .stats { break-inside:avoid-page; }
+  .job-head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; }
+  .job-head h3 { font:600 11pt var(--sans); letter-spacing:-.01em; }
+  .job-head .when { font:400 8.4pt var(--mono); color:var(--soft); white-space:nowrap; }
+  .job .sub { font-size:9.2pt; color:var(--soft); margin:1px 0 6px; }
+  ul { list-style:none; }
+  li { position:relative; padding-left:14px; margin-bottom:4px; color:#2a2823; }
+  li::before { content:''; position:absolute; left:0; top:.68em; width:6px; height:1px; background:var(--signal); }
+  li b { font-weight:600; color:var(--text); }
+
+  .two { display:grid; grid-template-columns:1.15fr 1fr; gap:28px; }
+  .tags { display:flex; flex-wrap:wrap; gap:5px; }
+  .tags span { font:400 8.2pt var(--sans); padding:3px 8px; border:1px solid var(--rule); border-radius:99px; color:#2f2d28; }
+  .plain li { margin-bottom:3px; }
+  .foot { margin-top:16px; padding-top:9px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; font:400 7.6pt var(--mono); color:var(--mute); }
+
+  @media (max-width:720px) {
+    .sheet { padding:28px 20px; margin-top:16px; }
+    header { grid-template-columns:1fr; } .contact { text-align:left; }
+    h1 { font-size:34pt; }
+    .stats { grid-template-columns:1fr 1fr; } .stat:nth-child(3) { border-left:0; padding-left:0; } .stat:nth-child(n+3) { border-top:1px solid var(--rule); }
+    .two { grid-template-columns:1fr; gap:0; }
+    .job-head { flex-direction:column; gap:0; }
+  }
+  @page { size:Letter; margin:0; }
+  @media print {
+    body { background:var(--paper); }
+    .bar { display:none; }
+    .sheet { width:auto; margin:0; box-shadow:none; border-radius:0; padding:.45in .55in .4in; }
+    body { font-size:9.9pt; line-height:1.45; }
+    .summary { font-size:10pt; }
+    li { margin-bottom:3px; }
+    h2 { margin:14px 0 7px; }
+    a { color:inherit; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <a class="back" href="./">← cloudnomad.us</a>
+  <div class="acts">
+    <a class="btn" href="Blake-Corbit-Resume.pdf" download>Download PDF</a>
+    <button class="btn solid" onclick="window.print()">Print</button>
+  </div>
+</div>
+
+<main class="sheet">
+  <header>
+    <div>
+      <h1>Blake Corbit<em>.</em></h1>
+      <div class="role-line">Customer Support Leader · AI-native support operations</div>
+    </div>
+    <div class="contact">
+      Milford, NH · Remote, US<br>
+      <a href="mailto:blake.a.corbit@gmail.com">blake.a.corbit@gmail.com</a><br>
+      (603) 732-3032<br>
+      <a href="https://www.linkedin.com/in/blakecorbit">linkedin.com/in/blakecorbit</a> · <a href="https://cloudnomad.us">cloudnomad.us</a>
+    </div>
+  </header>
+
+  <p class="summary">I run Customer Support at AutoVitals, a B2B SaaS platform, reporting directly to the CEO. I'm accountable for the team, its operating plan and its budget. I build support around measured KPIs, a level-based org design and data-driven workforce planning, and I use AI to run the operation: our help desk is administered through an AI agent I built. In one quarter my team took <b>first replies inside five minutes from 22% to 88%</b> and <b>cut time to resolve by 54%</b>. I also proved that customers we answer fast <b>cancel 42% less</b>.</p>
+
+  <div class="stats">
+    <div class="stat"><b>22→88<small>%</small></b><span>First reply ≤ 5 min, one quarter</span></div>
+    <div class="stat"><b>41→56<small>%</small></b><span>First-contact resolution</span></div>
+    <div class="stat"><b>−54<small>%</small></b><span>Median time to resolve</span></div>
+    <div class="stat"><b>−42<small>%</small></b><span>Churn among fast-served customers</span></div>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head"><h3>AutoVitals — Head of Customer Support</h3><span class="when">2026 – present</span></div>
+    <div class="sub">Manager, Customer Support · promoted to Associate Director, Customer Support, Jan 2027 · reports to the CEO · Support Levels 1–4</div>
+    <ul>
+      <li><b>Took first reply inside five minutes from 22% to 88% in one quarter</b> and median time to resolve from 48 to 22 minutes. Did it with a one-click pickup app, a 5-minute SLA across all levels and coverage redesigned around demand.</li>
+      <li><b>Raised first-contact resolution from 41% to 56%</b> against a 70% target. Analysed 728 misses and traced half to information the intake form could capture; the intake redesign is now on the 2027 roadmap.</li>
+      <li><b>Turned speed into a retention KPI.</b> Joined Zendesk to Salesforce churn data (911 customer half-years, three periods): customers answered fast cancel 11% of the time, against 19% for the slowest.</li>
+      <li><b>Redesigned Support as a Level 1–4 organization</b> separate from Customer Success, with job descriptions, KPIs for each level, a progression matrix, specialty tracks and pay bands. Every role above Level 1 is filled by internal promotion.</li>
+      <li><b>Owns workforce planning and cost to serve.</b> Built a regression capacity model on 28 months of data: work per customer fell 37% while the customer base grew 15%. It replaced headcount-by-volume with hiring triggered by projected load, and cut the 2027 hiring ask from three to two.</li>
+      <li><b>Absorbed four product lines and the company's main phone line</b> without adding headcount for volume. A call-path analysis of 2,166 calls put 97% of callers through to a person and cut unanswered queue calls from 33 to 2 a week.</li>
+      <li><b>Governs AI in support</b>: wrote the rules for an AI diagnosis agent (80% accuracy over 30 rated escalations before it gets more scope, a person always talks to the customer, rollout one category at a time).</li>
+      <li><b>Runs the operation with AI</b>: a 62-tool AI-agent interface to Zendesk (every write previewed first) and read-only connectors to Salesforce, Zoom and production data. Also a 20-agent AI audit of 469 knowledge sources against 3,837 tickets, and an LLM triage assist that matched 72–83% of live tickets to a known fix, with an agent approving each match.</li>
+      <li><b>Took over support for an acquired AI product</b>: moved it into Zendesk, built a 16-category taxonomy and 7 triage lanes, and turned users' thumbs-down ratings into a review loop with five failure branches.</li>
+      <li><b>Built the knowledge and quality systems</b>: restructured all 297 help-center articles by role in one change window with rollback, and wrote 4× as many new articles as in 2025; moved CSAT to a 1–5 effort score with detractor alerts; raised routing accuracy from 86% to 91%; built a KPI-tied bonus engine with 37 tests.</li>
+      <li><b>Built hiring and onboarding</b>: a scored interview rubric, a 3-week certified bootcamp and 12 training modules. Hired five specialists in two waves. Wrote the 2026–27 Support transformation plan and merged three department plans into one leadership deck.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>AutoVitals — Technical Support Team Lead</h3><span class="when">2025 – 2026</span></div>
+    <ul>
+      <li><b>Held the queue through a 7-to-3 headcount trough</b>, personally handling about 45% of all tickets. Ran Support with no manager above me from late 2025, then rebuilt the team.</li>
+      <li><b>Fixed misleading SLA reporting</b>: an 82% "breach rate" came from internal tickets timed against a customer SLA. Replaced it with a tag-driven exemption and audit trail. Connected Salesforce to Zendesk by customer ID (account link rate 42% → 94%) to segment every ticket by revenue band and account type.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>AutoVitals — Technical / Customer Support Specialist</h3><span class="when">2021 – 2025</span></div>
+    <ul>
+      <li><b>Raised first-contact resolution from 62% to 78%</b> with a diagnostic toolkit for SQL Server, network and integration failures. Held a 97% CSAT over 14,700+ tickets solved personally, about a quarter of company volume.</li>
+    </ul>
+  </div>
+
+  <div class="two">
+    <div>
+      <h2>Leadership</h2>
+      <div class="tags">
+        <span>Support org design &amp; leveling</span><span>KPI design &amp; exec reporting</span><span>Workforce &amp; capacity planning</span><span>Cost to serve</span><span>Quality &amp; effort scoring</span><span>Knowledge management</span><span>Escalation design</span><span>AI governance &amp; handoff rules</span><span>Hiring &amp; onboarding</span><span>Incentive design</span>
+      </div>
+    </div>
+    <div>
+      <h2>Systems</h2>
+      <div class="tags">
+        <span>Zendesk Support</span><span>Zendesk Guide</span><span>Explore</span><span>ZIS</span><span>Salesforce</span><span>Jira</span><span>Confluence</span><span>Zoom Phone</span><span>Pendo</span><span>Claude</span><span>OpenAI</span><span>MCP</span><span>Python</span><span>SQL</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Distinction</h2>
+  <ul class="plain">
+    <li><b>Appalachian Trail thru-hike</b>: 2,192 miles in 100 days.</li>
+    <li><b>Eagle Scout</b>. St. Paul's School Advanced Studies Program in LISP and artificial intelligence.</li>
+  </ul>
+
+  <div class="foot"><span>Metrics from Zendesk, Salesforce and Zoom under fixed KPI rules; Q4 2026 unless noted.</span><span>cloudnomad.us</span></div>
+</main>
+
+</body>
+</html>
